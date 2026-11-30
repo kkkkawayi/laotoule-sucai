@@ -1,0 +1,40 @@
+{
+  "clip_id": "cognitive_c6_n",
+  "status": "ok",
+  "category_id": "cognitive",
+  "pair_id": "c6",
+  "label": "negative",
+  "duration": 20,
+  "scene": "小区步道",
+  "model": "seedance_2.5_flash",
+  "seconds": 20.064,
+  "credits": 140,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.036,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 10.0,
+        "text": "302",
+        "no_speech_prob": 0.01
+      }
+    ],
+    "text": "302"
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "画面呈现从胸口向下看的手部、钥匙及前方路面，视野随动作移动，无面部入镜。",
+    "label_match": "yes",
+    "target_seen": [
+      "手攥钥匙走在步道上",
+      "手指着墙上的302门牌号",
+      "伸手推向深色单元门"
+    ],
+    "issues": [
+      "出镜的手部皮肤较为年轻，与‘老人’的设定存在一定出入"
+    ],
+    "confidence": 5,
+    "summary": "符合正常行为的硬负例设定，有明确的目的性动作（看门牌、推门），未出现目标异常行为。"
+  }
+}

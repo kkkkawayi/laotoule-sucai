@@ -1,0 +1,41 @@
+{
+  "clip_id": "fall_f3_n",
+  "status": "ok",
+  "category_id": "fall",
+  "pair_id": "f3",
+  "label": "negative",
+  "duration": 12,
+  "scene": "客厅地毯",
+  "model": "seedance_2.5_flash",
+  "seconds": 12.064,
+  "credits": 84,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.0504,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.0,
+        "text": "订阅,订阅,订阅,订阅,订阅,订阅。",
+        "no_speech_prob": 0.77
+      }
+    ],
+    "text": "订阅,订阅,订阅,订阅,订阅,订阅。"
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "画面始终未出现脸部或相机本身，双脚在前方，手从画面下沿入画，符合胸前第一人称视角特征。",
+    "label_match": "yes",
+    "target_seen": [
+      "右手伸向地毯上的遥控器",
+      "手抓起遥控器贴近镜头",
+      "起身将遥控器放回茶几上"
+    ],
+    "issues": [
+      "遥控器按键特写时存在AI生成的模糊和变形痕迹",
+      "图7手拿遥控器时，手臂的透视比例略微不协调"
+    ],
+    "confidence": 5,
+    "summary": "视频准确呈现了POV视角下弯腰捡起遥控器并放回茶几的正常行为，未出现跌倒等异常动作，属于硬负例。"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "clip_id": "cognitive_c2_n",
+  "status": "ok",
+  "category_id": "cognitive",
+  "pair_id": "c2",
+  "label": "negative",
+  "duration": 20,
+  "scene": "厨房水槽",
+  "model": "seedance_2.5_flash",
+  "seconds": 20.064,
+  "credits": 140,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.0165,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 7.0,
+        "text": "水",
+        "no_speech_prob": 0.5
+      },
+      {
+        "start": 7.0,
+        "end": 10.0,
+        "text": "水",
+        "no_speech_prob": 0.5
+      },
+      {
+        "start": 10.0,
+        "end": 14.0,
+        "text": "水",
+        "no_speech_prob": 0.5
+      },
+      {
+        "start": 14.0,
+        "end": 17.0,
+        "text": "水",
+        "no_speech_prob": 0.5
+      },
+      {
+        "start": 17.0,
+        "end": 20.0,
+        "text": "水",
+        "no_speech_prob": 0.5
+      },
+      {
+        "start": 20.0,
+        "end": 23.0,
+        "text": "水",
+        "no_speech_prob": 0.5
+      },
+      {
+        "start": 23.0,
+        "end": 27.0,
+        "text": "水",
+        "no_speech_prob": 0.5
+      }
+    ],
+    "text": "水 水 水 水 水 水 水"
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "画面下方伸出双手，无下巴、脸部和脖子遮挡，视角为胸前第一人称略向下平视。",
+    "label_match": "yes",
+    "target_seen": [
+      "图3、4、5中双手将碗举起并对准镜头查看、搓洗碗底深色污渍",
+      "图1、2、7中在流水下用海绵或手洗刷碗内",
+      "图8双手拿着洗净的白碗，背景为沥水架"
+    ],
+    "issues": [
+      "图4中右手呈捏握姿势时手指结构严重变形、粘连",
+      "图5右手大拇指和食指形态不自然，出现结构崩坏",
+      "图2左手手腕和手背处皮肤质感呈明显的AI平滑涂抹感"
+    ],
+    "confidence": 5,
+    "summary": "视频展示了连贯的洗碗过程，包含发现并搓洗污渍的动作，无长时间停滞和发呆，属于典型的正常行为硬负例，但手部细节有较明显的AI生成缺陷。"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "clip_id": "cognitive_c6_p",
+  "status": "ok",
+  "category_id": "cognitive",
+  "pair_id": "c6",
+  "label": "positive",
+  "duration": 20,
+  "scene": "小区步道",
+  "model": "seedance_2.5_flash",
+  "seconds": 20.064,
+  "credits": 140,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.0251,
+    "segments": [],
+    "text": ""
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "视角位于胸口位置并向下倾斜，画面中只有手和前路，没有出现面部和相机。",
+    "label_match": "no",
+    "target_seen": [
+      "第一人称胸口视角",
+      "手持钥匙",
+      "图5视线发生短暂偏转"
+    ],
+    "issues": [
+      "画面中的手部皮肤光滑，不符合提示词中“老人”的身份设定",
+      "提示词要求“手垂下来”，但所有截图中手均保持在胸前举起，姿势僵硬",
+      "图5的视角和背景与前后图片差异较大，缺乏连贯性",
+      "手部大拇指与钥匙扣的交接处存在AI生成的结构瑕疵"
+    ],
+    "confidence": 4,
+    "summary": "虽然POV视角成立，但手部未呈现下垂动作且不符合老人特征，未能有效体现停滞状态，判定不匹配。"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "clip_id": "fall_f4_n",
+  "status": "ok",
+  "category_id": "fall",
+  "pair_id": "f4",
+  "label": "negative",
+  "duration": 12,
+  "scene": "老楼走廊",
+  "model": "seedance_2.5_flash",
+  "seconds": 12.064,
+  "credits": 84,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.0176,
+    "segments": [],
+    "text": ""
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "画面呈现第一人称俯视/平视视角，能看到自己伸出的手、黑布鞋和地面，无头颈部及面孔，符合胸前Ego视角。",
+    "label_match": "yes",
+    "target_seen": [
+      "图3低头看到迈步的黑布鞋",
+      "图5、图6手捏着灰鞋带在鞋面上打结",
+      "图7系好的黑布鞋特写，未见倒地",
+      "图8画面回到走廊地面前方"
+    ],
+    "issues": [
+      "图2中右手悬在半空，并未如描述所示扶着走廊墙，手部姿态略显生硬",
+      "图5和图6中系鞋带的手指结构有轻微模糊和粘连（AI生成痕迹）",
+      "图8视角相比图1有轻微漂移，且并未完全“回到平视”，仍带俯视角度"
+    ],
+    "confidence": 5,
+    "summary": "截图为第一人称视角正常弯腰系鞋带并起身的过程，完全符合硬负例特征，未出现跌倒或失衡异常。"
+  }
+}

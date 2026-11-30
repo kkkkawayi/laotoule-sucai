@@ -1,0 +1,35 @@
+{
+  "clip_id": "fall_f1_n",
+  "status": "ok",
+  "category_id": "fall",
+  "pair_id": "f1",
+  "label": "negative",
+  "duration": 12,
+  "scene": "浴室",
+  "model": "seedance_2.5_flash",
+  "seconds": 12.064,
+  "credits": 84,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.0311,
+    "segments": [],
+    "text": ""
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "画面呈现明显的向下俯视角度，能看到第一人称的手部动作和脚部边缘，符合胸前视角。",
+    "label_match": "yes",
+    "target_seen": [
+      "第一人称视角看到地上的白毛巾",
+      "身体下探，手伸向并抓住白毛巾",
+      "手攥着毛巾在地面移动",
+      "抓起毛巾，画面稍微抬起，未见跌倒"
+    ],
+    "issues": [
+      "画面左上角有“AI生成”水印，与描述中“无水印”不符",
+      "图4至图7中手部抓取毛巾的姿势和手指形态略显不自然"
+    ],
+    "confidence": 4,
+    "summary": "视频连续展示了正常弯腰捡毛巾的动作，属于硬负例，未出现跌倒或异常停滞。"
+  }
+}

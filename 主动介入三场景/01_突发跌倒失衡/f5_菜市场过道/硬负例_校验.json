@@ -1,0 +1,36 @@
+{
+  "clip_id": "fall_f5_n",
+  "status": "ok",
+  "category_id": "fall",
+  "pair_id": "f5",
+  "label": "negative",
+  "duration": 14,
+  "scene": "菜市场过道",
+  "model": "seedance_2.5_flash",
+  "seconds": 14.08,
+  "credits": 98,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.033,
+    "segments": [],
+    "text": ""
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "画面始终保持胸前第一人称视角，有穿着深色外套的手臂入画，无脸、下巴、脖子及相机本身。",
+    "label_match": "yes",
+    "target_seen": [
+      "左手提着装有青菜的塑料袋行走",
+      "视角向下，看到地上的葱并弯腰",
+      "右手捡起地上的葱",
+      "起身将葱放入袋子中"
+    ],
+    "issues": [
+      "图4中右手肤色异常发红，且手部边缘生成略显生硬",
+      "图1和图2中地上的葱的形态和位置存在轻微不连贯",
+      "图7双手交接葱与塑料袋时，手指和物品有轻微粘连感"
+    ],
+    "confidence": 5,
+    "summary": "视频呈现了正常的低头捡葱动作，符合第一人称视角，全程无跌倒或失衡的异常行为，属于标准的硬负例。"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "clip_id": "cognitive_c5_n",
+  "status": "ok",
+  "category_id": "cognitive",
+  "pair_id": "c5",
+  "label": "negative",
+  "duration": 20,
+  "scene": "卧室衣柜",
+  "model": "seedance_2.5_flash",
+  "seconds": 20.064,
+  "credits": 140,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.0294,
+    "segments": [],
+    "text": ""
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "画面视野位于胸口高度朝前偏下，仅见操作衣物的双手和手臂，未见人脸或相机本身。",
+    "label_match": "yes",
+    "target_seen": [
+      "左手将灰毛衣从衣架取下",
+      "双手分别拿着灰毛衣与蓝毛衣进行对比",
+      "将灰毛衣放入下层打开的抽屉中",
+      "手推回抽屉完成关闭动作"
+    ],
+    "issues": [
+      "图4与图5中，手中毛衣的袖子形状和体积存在AI生成常见的轻微不连贯形变"
+    ],
+    "confidence": 5,
+    "summary": "视频呈现了连续且有目的性的整理衣物过程，未出现动作停滞或发呆，符合硬负例特征。"
+  }
+}

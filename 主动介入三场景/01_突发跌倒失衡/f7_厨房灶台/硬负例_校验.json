@@ -1,0 +1,48 @@
+{
+  "clip_id": "fall_f7_n",
+  "status": "ok",
+  "category_id": "fall",
+  "pair_id": "f7",
+  "label": "negative",
+  "duration": 12,
+  "scene": "厨房灶台",
+  "model": "seedance_2.5_flash",
+  "seconds": 12.064,
+  "credits": 84,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.0374,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "text": "水",
+        "no_speech_prob": 0.32
+      },
+      {
+        "start": 9.0,
+        "end": 12.0,
+        "text": "大蒜",
+        "no_speech_prob": 0.32
+      }
+    ],
+    "text": "水 大蒜"
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "画面始终为胸前略微向下的第一人称视角，未见脸部及相机本身，符合描述。",
+    "label_match": "yes",
+    "target_seen": [
+      "图3、图4显示视角向下，手扶灶台边缘弯腰靠近地面",
+      "图5、图6显示手捡起地上的菜叶并丢入垃圾桶",
+      "图7、图8显示视角回到灶台，手持锅铲继续翻炒"
+    ],
+    "issues": [
+      "图4、图5中捡菜叶的手指结构有明显AI生成变形痕迹",
+      "图8中的锅铲手柄颜色材质（全银）与图1、图2（深红木色）不一致",
+      "图2到图3视角突变向下，缺乏连贯的身体弯腰过程感"
+    ],
+    "confidence": 4,
+    "summary": "视频准确呈现了胸前POV视角下的正常弯腰捡拾和炒菜行为，符合硬负例特征，未出现异常跌倒动作。"
+  }
+}

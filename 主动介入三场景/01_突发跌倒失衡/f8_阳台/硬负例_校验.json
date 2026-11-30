@@ -1,0 +1,37 @@
+{
+  "clip_id": "fall_f8_n",
+  "status": "ok",
+  "category_id": "fall",
+  "pair_id": "f8",
+  "label": "negative",
+  "duration": 10,
+  "scene": "阳台",
+  "model": "seedance_2.5_flash",
+  "seconds": 10.08,
+  "credits": 70,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.0141,
+    "segments": [],
+    "text": ""
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "视角位于胸前略微向下，能看到穿着枣红开衫的双手操作衣物，全程未见人脸或头颈部位。",
+    "label_match": "yes",
+    "target_seen": [
+      "双手整理挂在衣架上的白衬衫",
+      "手拿老花镜移动到窗台位置",
+      "老花镜被放置在带水渍的窗台上",
+      "视角恢复平视继续操作衣物"
+    ],
+    "issues": [
+      "图4-5中手拿老花镜的动作存在明显的AI变形和穿模，手指结构异常",
+      "图6中手部迅速移开时的画面出现模糊和结构崩坏",
+      "图7中衬衫领口和衣架的结构不符合物理真实感",
+      "图8中衣服领子的形态与前面画面明显不一致"
+    ],
+    "confidence": 4,
+    "summary": "视频符合胸前第一人称视角，展示了放置眼镜和晾衣服的正常行为，未出现要求的异常动作，但部分帧手部存在AI生成瑕疵。"
+  }
+}

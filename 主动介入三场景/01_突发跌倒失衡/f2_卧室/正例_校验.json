@@ -1,0 +1,32 @@
+{
+  "clip_id": "fall_f2_p",
+  "status": "ok",
+  "category_id": "fall",
+  "pair_id": "f2",
+  "label": "positive",
+  "duration": 14,
+  "scene": "卧室",
+  "model": "seedance_2.5_flash",
+  "seconds": 14.08,
+  "credits": 98,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.1103,
+    "segments": [],
+    "text": ""
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "画面自始至终未出现人物面部、下巴或相机，画面下方可见穿着浅灰色长袖的手臂和手部动作。",
+    "label_match": "yes",
+    "target_seen": [
+      "画面视角发生剧烈倾斜，身体明显失衡",
+      "视角高度骤降至地面，看到床沿垂下的床单",
+      "跌坐在地后看到深色睡裤双腿，保持坐地姿势",
+      "双手撑地或放在腿上，没有站起"
+    ],
+    "issues": [],
+    "confidence": 5,
+    "summary": "视频通过第一人称视角完整呈现了从床边失衡跌落到地上的过程，并保持坐地姿势，符合突发跌倒/失衡的正例标签要求。"
+  }
+}

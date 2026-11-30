@@ -1,0 +1,39 @@
+{
+  "clip_id": "acute_h1_n",
+  "status": "ok",
+  "category_id": "acute",
+  "pair_id": "h1",
+  "label": "negative",
+  "duration": 15,
+  "scene": "麻将桌",
+  "model": "seedance_2.5_flash",
+  "seconds": 15.072,
+  "credits": 105,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.0499,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 11.7,
+        "text": "哎呀 这牌打的我都要输了啊",
+        "no_speech_prob": 0.13
+      }
+    ],
+    "text": "哎呀 这牌打的我都要输了啊"
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "画面始终呈现第一人称胸前视角，微向下看，可见双手和桌面，未显现面部。",
+    "label_match": "yes",
+    "target_seen": [
+      "右手摸牌并整理牌面",
+      "端起桌上的玻璃茶杯",
+      "放下茶杯后继续摸牌",
+      "手部动作自然，无停滞或异常动作"
+    ],
+    "issues": [],
+    "confidence": 5,
+    "summary": "画面展示的是正常的麻将打牌和喝茶行为，符合硬负例，未出现躯体不适症状。"
+  }
+}

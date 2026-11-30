@@ -1,0 +1,47 @@
+{
+  "clip_id": "cognitive_c7_p",
+  "status": "ok",
+  "category_id": "cognitive",
+  "pair_id": "c7",
+  "label": "positive",
+  "duration": 18,
+  "scene": "菜市场摊位",
+  "model": "seedance_2.5_flash",
+  "seconds": 18.08,
+  "credits": 126,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.1055,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 6.0,
+        "text": "要哪个?",
+        "no_speech_prob": 0.04
+      },
+      {
+        "start": 14.0,
+        "end": 15.0,
+        "text": "要哪个?",
+        "no_speech_prob": 0.04
+      }
+    ],
+    "text": "要哪个? 要哪个?"
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "画面为胸前第一人称视角，可见双手动作和正前方的菜摊及摊主，未见自身面部。",
+    "label_match": "yes",
+    "target_seen": [
+      "第一人称视角在菜摊前，手捏着零钱",
+      "手部动作悬在半空，没有进行挑菜",
+      "连续多张截图中画面几乎无变化，人物处于停滞状态"
+    ],
+    "issues": [
+      "图2至图4中手部结构畸形，似乎出现了多只左手",
+      "前后图片中手部动作不连贯，图2突然出现塑料袋"
+    ],
+    "confidence": 4,
+    "summary": "视频符合胸前第一人称视角，且准确生成了在菜市场摊位前长时间停滞的特征，但手部动作存在明显的AI生成缺陷。"
+  }
+}

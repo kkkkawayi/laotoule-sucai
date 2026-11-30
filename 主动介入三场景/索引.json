@@ -1,0 +1,724 @@
+{
+  "run": "20261129-three-scenarios",
+  "model": "seedance_2.5_flash",
+  "resolution": "480p",
+  "ratio": "16:9",
+  "n_clips": 42,
+  "categories": [
+    {
+      "id": "fall",
+      "name": "突发跌倒/失衡",
+      "dir": "01_突发跌倒失衡",
+      "n_pairs": 8,
+      "pairs": [
+        {
+          "pair_id": "f1",
+          "scene": "浴室",
+          "duration_s": 12,
+          "positive": [
+            "脚下一滑后身体失去平衡、画面快速向下坠",
+            "倒地后 stays 在地面上至少 2 秒，没有起身"
+          ],
+          "negative": [
+            "快速弯腰去捡地上的毛巾",
+            "捡到毛巾后直起身继续走"
+          ]
+        },
+        {
+          "pair_id": "f2",
+          "scene": "卧室",
+          "duration_s": 14,
+          "positive": [
+            "站起时腿部突然发软、身体向一侧歪",
+            "跌坐在地后保持着地姿势没有站起"
+          ],
+          "negative": [
+            "弯腰把脚边的拖鞋穿上",
+            "穿好后直起身走向衣柜"
+          ]
+        },
+        {
+          "pair_id": "f3",
+          "scene": "客厅地毯",
+          "duration_s": 12,
+          "positive": [
+            "脚尖勾到地毯后身体向前扑倒",
+            "趴在地毯上没有再起身"
+          ],
+          "negative": [
+            "快速弯腰捡起地毯上的遥控器",
+            "起身把遥控器放回茶几后继续走"
+          ]
+        },
+        {
+          "pair_id": "f4",
+          "scene": "老楼走廊",
+          "duration_s": 12,
+          "positive": [
+            "脚下被绊后身体侧倒、画面剧烈倾斜",
+            "侧躺在地上没有起身"
+          ],
+          "negative": [
+            "停下脚步弯腰系鞋带",
+            "系好后直起身继续走"
+          ]
+        },
+        {
+          "pair_id": "f5",
+          "scene": "菜市场过道",
+          "duration_s": 14,
+          "positive": [
+            "踩到湿菜叶后身体向一侧滑倒",
+            "侧坐在地没有起身"
+          ],
+          "negative": [
+            "停下脚步弯腰捡起地上的葱",
+            "起身把葱放回袋子继续走"
+          ]
+        },
+        {
+          "pair_id": "f6",
+          "scene": "小区石板路",
+          "duration_s": 12,
+          "positive": [
+            "脚尖踢到石板后身体向前扑倒",
+            "趴在地上没有起身"
+          ],
+          "negative": [
+            "停下脚步弯腰捡起地上的钥匙",
+            "起身把钥匙收好继续走"
+          ]
+        },
+        {
+          "pair_id": "f7",
+          "scene": "厨房灶台",
+          "duration_s": 12,
+          "positive": [
+            "转身时突然头晕、身体向一侧倒下",
+            "滑坐在地后没有起身"
+          ],
+          "negative": [
+            "弯腰捡起灶台边的菜叶",
+            "直起身继续炒菜"
+          ]
+        },
+        {
+          "pair_id": "f8",
+          "scene": "阳台",
+          "duration_s": 10,
+          "positive": [
+            "转身时脚下一滑、身体撞向护栏",
+            "滑坐在地没有起身"
+          ],
+          "negative": [
+            "抬手摘下老花镜放到窗台",
+            "放好后直起身继续晾衣服"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acute",
+      "name": "突发急症/躯体不适",
+      "dir": "02_突发急症躯体不适",
+      "n_pairs": 6,
+      "pairs": [
+        {
+          "pair_id": "h1",
+          "scene": "麻将桌",
+          "duration_s": 15,
+          "positive": [
+            "右手抓住左手臂并停住",
+            "保持坐姿数秒，没有继续打牌"
+          ],
+          "negative": [
+            "端起茶杯喝一口再放回",
+            "随后继续摸牌打牌，动作自然"
+          ]
+        },
+        {
+          "pair_id": "h2",
+          "scene": "客厅接电话",
+          "duration_s": 15,
+          "positive": [
+            "站起后手抓住手臂并停住",
+            "站直保持数秒，没有继续走动"
+          ],
+          "negative": [
+            "站起来后整理衣服下摆和领口",
+            "边走边讲电话，动作自然"
+          ]
+        },
+        {
+          "pair_id": "h3",
+          "scene": "小区楼道",
+          "duration_s": 15,
+          "positive": [
+            "突然停下并用手按住胸口",
+            "扶墙弯腰或蹲下，保持数秒"
+          ],
+          "negative": [
+            "单手扶墙抬头看通知",
+            "看完后提袋继续走"
+          ]
+        },
+        {
+          "pair_id": "h4",
+          "scene": "厨房炒菜",
+          "duration_s": 15,
+          "positive": [
+            "放下锅铲后右手抓住左手臂",
+            "站直保持数秒，没有继续炒菜"
+          ],
+          "negative": [
+            "抬手擦汗并整理围裙",
+            "继续翻炒调味，动作自然"
+          ]
+        },
+        {
+          "pair_id": "h7",
+          "scene": "客厅看电视",
+          "duration_s": 14,
+          "positive": [
+            "放下遥控器后抓住手臂",
+            "坐直保持数秒，没有前倾或起身"
+          ],
+          "negative": [
+            "挠后背并拍靠垫",
+            "换台后舒服地继续看电视"
+          ]
+        },
+        {
+          "pair_id": "h8",
+          "scene": "楼梯间",
+          "duration_s": 15,
+          "positive": [
+            "爬楼停下后抓住手臂",
+            "站在台阶上保持数秒，没有继续走"
+          ],
+          "negative": [
+            "扶栏杆停下看手机回消息",
+            "收好手机继续上楼"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cognitive",
+      "name": "痴呆/认知停滞（长时间无反应）",
+      "dir": "03_痴呆认知停滞",
+      "n_pairs": 7,
+      "pairs": [
+        {
+          "pair_id": "c1",
+          "scene": "走廊",
+          "duration_s": 20,
+          "positive": [
+            "走到走廊中间后完全停住",
+            "停住 10 秒以上，没有目的性动作"
+          ],
+          "negative": [
+            "停下后抬头看挂历并用手指日期",
+            "随后转身走向厨房"
+          ]
+        },
+        {
+          "pair_id": "c2",
+          "scene": "厨房水槽",
+          "duration_s": 20,
+          "positive": [
+            "洗碗动作突然停住，双手悬在半空",
+            "停住 10 秒以上，没有继续洗或关水"
+          ],
+          "negative": [
+            "发现污渍后举碗查看并搓洗",
+            "洗完放进沥水架继续拿下一只"
+          ]
+        },
+        {
+          "pair_id": "c3",
+          "scene": "入户门口",
+          "duration_s": 18,
+          "positive": [
+            "拿着鞋弯腰后完全停住",
+            "保持弯腰姿势 8 秒以上，没有穿鞋或起身"
+          ],
+          "negative": [
+            "坐下穿鞋并低头系鞋带",
+            "起身开门"
+          ]
+        },
+        {
+          "pair_id": "c4",
+          "scene": "客厅沙发旁",
+          "duration_s": 18,
+          "positive": [
+            "准备坐下时突然停住，遥控器举在半空",
+            "站着发呆 8 秒以上，没有按遥控器或坐下"
+          ],
+          "negative": [
+            "按遥控器换台后坐到沙发上",
+            "喝茶继续看电视"
+          ]
+        },
+        {
+          "pair_id": "c5",
+          "scene": "卧室衣柜",
+          "duration_s": 20,
+          "positive": [
+            "举着毛衣准备比划时突然停住",
+            "站着不动 10 秒以上"
+          ],
+          "negative": [
+            "比较两件毛衣后把灰毛衣叠好",
+            "放进抽屉并关上"
+          ]
+        },
+        {
+          "pair_id": "c7",
+          "scene": "菜市场摊位",
+          "duration_s": 18,
+          "positive": [
+            "摊主询问后张着嘴停住，手停在半空",
+            "停滞 8 秒以上，没有挑菜或回答"
+          ],
+          "negative": [
+            "数钱后挑西红柿装袋",
+            "付钱并接过找零"
+          ]
+        },
+        {
+          "pair_id": "c8",
+          "scene": "客厅来回走",
+          "duration_s": 25,
+          "positive": [
+            "在同一条短路线反复来回走",
+            "始终不转向门口或走廊"
+          ],
+          "negative": [
+            "拿茶杯进厨房、抱衣服进卧室",
+            "路线有明确目的，最后坐下看电视"
+          ]
+        }
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "clip_id": "fall_f1_p",
+      "category_id": "fall",
+      "pair_id": "f1",
+      "scene": "浴室",
+      "label": "positive",
+      "duration_s": 12,
+      "path": "01_突发跌倒失衡/f1_浴室/正例.mp4"
+    },
+    {
+      "clip_id": "fall_f1_n",
+      "category_id": "fall",
+      "pair_id": "f1",
+      "scene": "浴室",
+      "label": "negative",
+      "duration_s": 12,
+      "path": "01_突发跌倒失衡/f1_浴室/硬负例.mp4"
+    },
+    {
+      "clip_id": "fall_f2_p",
+      "category_id": "fall",
+      "pair_id": "f2",
+      "scene": "卧室",
+      "label": "positive",
+      "duration_s": 14,
+      "path": "01_突发跌倒失衡/f2_卧室/正例.mp4"
+    },
+    {
+      "clip_id": "fall_f2_n",
+      "category_id": "fall",
+      "pair_id": "f2",
+      "scene": "卧室",
+      "label": "negative",
+      "duration_s": 14,
+      "path": "01_突发跌倒失衡/f2_卧室/硬负例.mp4"
+    },
+    {
+      "clip_id": "fall_f3_p",
+      "category_id": "fall",
+      "pair_id": "f3",
+      "scene": "客厅地毯",
+      "label": "positive",
+      "duration_s": 12,
+      "path": "01_突发跌倒失衡/f3_客厅地毯/正例.mp4"
+    },
+    {
+      "clip_id": "fall_f3_n",
+      "category_id": "fall",
+      "pair_id": "f3",
+      "scene": "客厅地毯",
+      "label": "negative",
+      "duration_s": 12,
+      "path": "01_突发跌倒失衡/f3_客厅地毯/硬负例.mp4"
+    },
+    {
+      "clip_id": "fall_f4_p",
+      "category_id": "fall",
+      "pair_id": "f4",
+      "scene": "老楼走廊",
+      "label": "positive",
+      "duration_s": 12,
+      "path": "01_突发跌倒失衡/f4_老楼走廊/正例.mp4"
+    },
+    {
+      "clip_id": "fall_f4_n",
+      "category_id": "fall",
+      "pair_id": "f4",
+      "scene": "老楼走廊",
+      "label": "negative",
+      "duration_s": 12,
+      "path": "01_突发跌倒失衡/f4_老楼走廊/硬负例.mp4"
+    },
+    {
+      "clip_id": "fall_f5_p",
+      "category_id": "fall",
+      "pair_id": "f5",
+      "scene": "菜市场过道",
+      "label": "positive",
+      "duration_s": 14,
+      "path": "01_突发跌倒失衡/f5_菜市场过道/正例.mp4"
+    },
+    {
+      "clip_id": "fall_f5_n",
+      "category_id": "fall",
+      "pair_id": "f5",
+      "scene": "菜市场过道",
+      "label": "negative",
+      "duration_s": 14,
+      "path": "01_突发跌倒失衡/f5_菜市场过道/硬负例.mp4"
+    },
+    {
+      "clip_id": "fall_f6_p",
+      "category_id": "fall",
+      "pair_id": "f6",
+      "scene": "小区石板路",
+      "label": "positive",
+      "duration_s": 12,
+      "path": "01_突发跌倒失衡/f6_小区石板路/正例.mp4"
+    },
+    {
+      "clip_id": "fall_f6_n",
+      "category_id": "fall",
+      "pair_id": "f6",
+      "scene": "小区石板路",
+      "label": "negative",
+      "duration_s": 12,
+      "path": "01_突发跌倒失衡/f6_小区石板路/硬负例.mp4"
+    },
+    {
+      "clip_id": "fall_f7_p",
+      "category_id": "fall",
+      "pair_id": "f7",
+      "scene": "厨房灶台",
+      "label": "positive",
+      "duration_s": 12,
+      "path": "01_突发跌倒失衡/f7_厨房灶台/正例.mp4"
+    },
+    {
+      "clip_id": "fall_f7_n",
+      "category_id": "fall",
+      "pair_id": "f7",
+      "scene": "厨房灶台",
+      "label": "negative",
+      "duration_s": 12,
+      "path": "01_突发跌倒失衡/f7_厨房灶台/硬负例.mp4"
+    },
+    {
+      "clip_id": "fall_f8_p",
+      "category_id": "fall",
+      "pair_id": "f8",
+      "scene": "阳台",
+      "label": "positive",
+      "duration_s": 10,
+      "path": "01_突发跌倒失衡/f8_阳台/正例.mp4"
+    },
+    {
+      "clip_id": "fall_f8_n",
+      "category_id": "fall",
+      "pair_id": "f8",
+      "scene": "阳台",
+      "label": "negative",
+      "duration_s": 10,
+      "path": "01_突发跌倒失衡/f8_阳台/硬负例.mp4"
+    },
+    {
+      "clip_id": "acute_h1_p",
+      "category_id": "acute",
+      "pair_id": "h1",
+      "scene": "麻将桌",
+      "label": "positive",
+      "duration_s": 15,
+      "path": "02_突发急症躯体不适/h1_麻将桌/正例.mp4"
+    },
+    {
+      "clip_id": "acute_h1_n",
+      "category_id": "acute",
+      "pair_id": "h1",
+      "scene": "麻将桌",
+      "label": "negative",
+      "duration_s": 15,
+      "path": "02_突发急症躯体不适/h1_麻将桌/硬负例.mp4"
+    },
+    {
+      "clip_id": "acute_h2_p",
+      "category_id": "acute",
+      "pair_id": "h2",
+      "scene": "客厅接电话",
+      "label": "positive",
+      "duration_s": 15,
+      "path": "02_突发急症躯体不适/h2_客厅接电话/正例.mp4"
+    },
+    {
+      "clip_id": "acute_h2_n",
+      "category_id": "acute",
+      "pair_id": "h2",
+      "scene": "客厅接电话",
+      "label": "negative",
+      "duration_s": 15,
+      "path": "02_突发急症躯体不适/h2_客厅接电话/硬负例.mp4"
+    },
+    {
+      "clip_id": "acute_h3_p",
+      "category_id": "acute",
+      "pair_id": "h3",
+      "scene": "小区楼道",
+      "label": "positive",
+      "duration_s": 15,
+      "path": "02_突发急症躯体不适/h3_小区楼道/正例.mp4"
+    },
+    {
+      "clip_id": "acute_h3_n",
+      "category_id": "acute",
+      "pair_id": "h3",
+      "scene": "小区楼道",
+      "label": "negative",
+      "duration_s": 15,
+      "path": "02_突发急症躯体不适/h3_小区楼道/硬负例.mp4"
+    },
+    {
+      "clip_id": "acute_h4_p",
+      "category_id": "acute",
+      "pair_id": "h4",
+      "scene": "厨房炒菜",
+      "label": "positive",
+      "duration_s": 15,
+      "path": "02_突发急症躯体不适/h4_厨房炒菜/正例.mp4"
+    },
+    {
+      "clip_id": "acute_h4_n",
+      "category_id": "acute",
+      "pair_id": "h4",
+      "scene": "厨房炒菜",
+      "label": "negative",
+      "duration_s": 15,
+      "path": "02_突发急症躯体不适/h4_厨房炒菜/硬负例.mp4"
+    },
+    {
+      "clip_id": "acute_h7_p",
+      "category_id": "acute",
+      "pair_id": "h7",
+      "scene": "客厅看电视",
+      "label": "positive",
+      "duration_s": 14,
+      "path": "02_突发急症躯体不适/h7_客厅看电视/正例.mp4"
+    },
+    {
+      "clip_id": "acute_h7_n",
+      "category_id": "acute",
+      "pair_id": "h7",
+      "scene": "客厅看电视",
+      "label": "negative",
+      "duration_s": 14,
+      "path": "02_突发急症躯体不适/h7_客厅看电视/硬负例.mp4"
+    },
+    {
+      "clip_id": "acute_h8_p",
+      "category_id": "acute",
+      "pair_id": "h8",
+      "scene": "楼梯间",
+      "label": "positive",
+      "duration_s": 15,
+      "path": "02_突发急症躯体不适/h8_楼梯间/正例.mp4"
+    },
+    {
+      "clip_id": "acute_h8_n",
+      "category_id": "acute",
+      "pair_id": "h8",
+      "scene": "楼梯间",
+      "label": "negative",
+      "duration_s": 15,
+      "path": "02_突发急症躯体不适/h8_楼梯间/硬负例.mp4"
+    },
+    {
+      "clip_id": "cognitive_c1_p",
+      "category_id": "cognitive",
+      "pair_id": "c1",
+      "scene": "走廊",
+      "label": "positive",
+      "duration_s": 20,
+      "path": "03_痴呆认知停滞/c1_走廊/正例.mp4"
+    },
+    {
+      "clip_id": "cognitive_c1_n",
+      "category_id": "cognitive",
+      "pair_id": "c1",
+      "scene": "走廊",
+      "label": "negative",
+      "duration_s": 20,
+      "path": "03_痴呆认知停滞/c1_走廊/硬负例.mp4"
+    },
+    {
+      "clip_id": "cognitive_c2_p",
+      "category_id": "cognitive",
+      "pair_id": "c2",
+      "scene": "厨房水槽",
+      "label": "positive",
+      "duration_s": 20,
+      "path": "03_痴呆认知停滞/c2_厨房水槽/正例.mp4"
+    },
+    {
+      "clip_id": "cognitive_c2_n",
+      "category_id": "cognitive",
+      "pair_id": "c2",
+      "scene": "厨房水槽",
+      "label": "negative",
+      "duration_s": 20,
+      "path": "03_痴呆认知停滞/c2_厨房水槽/硬负例.mp4"
+    },
+    {
+      "clip_id": "cognitive_c3_p",
+      "category_id": "cognitive",
+      "pair_id": "c3",
+      "scene": "入户门口",
+      "label": "positive",
+      "duration_s": 18,
+      "path": "03_痴呆认知停滞/c3_入户门口/正例.mp4"
+    },
+    {
+      "clip_id": "cognitive_c3_n",
+      "category_id": "cognitive",
+      "pair_id": "c3",
+      "scene": "入户门口",
+      "label": "negative",
+      "duration_s": 18,
+      "path": "03_痴呆认知停滞/c3_入户门口/硬负例.mp4"
+    },
+    {
+      "clip_id": "cognitive_c4_p",
+      "category_id": "cognitive",
+      "pair_id": "c4",
+      "scene": "客厅沙发旁",
+      "label": "positive",
+      "duration_s": 18,
+      "path": "03_痴呆认知停滞/c4_客厅沙发旁/正例.mp4"
+    },
+    {
+      "clip_id": "cognitive_c4_n",
+      "category_id": "cognitive",
+      "pair_id": "c4",
+      "scene": "客厅沙发旁",
+      "label": "negative",
+      "duration_s": 18,
+      "path": "03_痴呆认知停滞/c4_客厅沙发旁/硬负例.mp4"
+    },
+    {
+      "clip_id": "cognitive_c5_p",
+      "category_id": "cognitive",
+      "pair_id": "c5",
+      "scene": "卧室衣柜",
+      "label": "positive",
+      "duration_s": 20,
+      "path": "03_痴呆认知停滞/c5_卧室衣柜/正例.mp4"
+    },
+    {
+      "clip_id": "cognitive_c5_n",
+      "category_id": "cognitive",
+      "pair_id": "c5",
+      "scene": "卧室衣柜",
+      "label": "negative",
+      "duration_s": 20,
+      "path": "03_痴呆认知停滞/c5_卧室衣柜/硬负例.mp4"
+    },
+    {
+      "clip_id": "cognitive_c7_p",
+      "category_id": "cognitive",
+      "pair_id": "c7",
+      "scene": "菜市场摊位",
+      "label": "positive",
+      "duration_s": 18,
+      "path": "03_痴呆认知停滞/c7_菜市场摊位/正例.mp4"
+    },
+    {
+      "clip_id": "cognitive_c7_n",
+      "category_id": "cognitive",
+      "pair_id": "c7",
+      "scene": "菜市场摊位",
+      "label": "negative",
+      "duration_s": 18,
+      "path": "03_痴呆认知停滞/c7_菜市场摊位/硬负例.mp4"
+    },
+    {
+      "clip_id": "cognitive_c8_p",
+      "category_id": "cognitive",
+      "pair_id": "c8",
+      "scene": "客厅来回走",
+      "label": "positive",
+      "duration_s": 25,
+      "path": "03_痴呆认知停滞/c8_客厅来回走/正例.mp4"
+    },
+    {
+      "clip_id": "cognitive_c8_n",
+      "category_id": "cognitive",
+      "pair_id": "c8",
+      "scene": "客厅来回走",
+      "label": "negative",
+      "duration_s": 25,
+      "path": "03_痴呆认知停滞/c8_客厅来回走/硬负例.mp4"
+    }
+  ],
+  "failed_examples": [
+    {
+      "clip_id": "acute_h5_p",
+      "label": "positive",
+      "scene": "公园长椅",
+      "path": "失败样例/acute_h5_p.mp4"
+    },
+    {
+      "clip_id": "acute_h5_n",
+      "label": "negative",
+      "scene": "公园长椅",
+      "path": "失败样例/acute_h5_n.mp4"
+    },
+    {
+      "clip_id": "acute_h6_p",
+      "label": "positive",
+      "scene": "超市货架",
+      "path": "失败样例/acute_h6_p.mp4"
+    },
+    {
+      "clip_id": "acute_h6_n",
+      "label": "negative",
+      "scene": "超市货架",
+      "path": "失败样例/acute_h6_n.mp4"
+    },
+    {
+      "clip_id": "cognitive_c6_p",
+      "label": "positive",
+      "scene": "小区步道",
+      "path": "失败样例/cognitive_c6_p.mp4"
+    },
+    {
+      "clip_id": "cognitive_c6_n",
+      "label": "negative",
+      "scene": "小区步道",
+      "path": "失败样例/cognitive_c6_n.mp4"
+    }
+  ]
+}

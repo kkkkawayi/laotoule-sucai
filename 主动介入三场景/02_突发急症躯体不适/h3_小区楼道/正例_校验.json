@@ -1,0 +1,36 @@
+{
+  "clip_id": "acute_h3_p",
+  "status": "ok",
+  "category_id": "acute",
+  "pair_id": "h3",
+  "label": "positive",
+  "duration": 15,
+  "scene": "小区楼道",
+  "model": "seedance_2.5_flash",
+  "seconds": 15.072,
+  "credits": 105,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.0577,
+    "segments": [],
+    "text": ""
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "全程为胸前第一人称向下视角，画面中仅出现穿着深灰外套的躯干和手部，未看到脸部、下巴和脖子。",
+    "label_match": "yes",
+    "target_seen": [
+      "手按在胸口/上衣处，视角开始倾斜",
+      "视角急剧下倾贴近地面，呈现蹲下状态",
+      "手向左侧墙壁方向伸出",
+      "水果掉落在楼道地面"
+    ],
+    "issues": [
+      "手部结构存在变形，细节不自然（如图3、图4）",
+      "水果从手提状态直接变成散落在地，掉落过程缺乏连贯的脱手动作",
+      "扶墙动作不够明确"
+    ],
+    "confidence": 4,
+    "summary": "截图为胸前第一人称视角，展示了手提水果时突然身体不适、俯身下蹲以及水果掉落在地上的画面，符合突发急症的异常行为正例。"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "clip_id": "fall_f2_n",
+  "status": "ok",
+  "category_id": "fall",
+  "pair_id": "f2",
+  "label": "negative",
+  "duration": 14,
+  "scene": "卧室",
+  "model": "seedance_2.5_flash",
+  "seconds": 14.08,
+  "credits": 98,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.0502,
+    "segments": [],
+    "text": ""
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "画面呈现第一人称胸前俯视/平视视角，能看到床沿、自己的双手、双腿和双脚。",
+    "label_match": "yes",
+    "target_seen": [
+      "双手撑在床面上",
+      "低头看到脚边的拖鞋",
+      "伸手辅助脚穿上拖鞋",
+      "穿好拖鞋后视角抬起准备走动"
+    ],
+    "issues": [
+      "图4中手与拖鞋接触的边缘存在AI生成的模糊和轻微变形",
+      "图3到图4的视角高度变化过渡稍显突兀"
+    ],
+    "confidence": 5,
+    "summary": "视频完整展示了老人从床上坐起、弯腰穿拖鞋再起身走动的正常连贯过程，未见任何跌倒或失衡等异常行为，符合硬负例特征。"
+  }
+}

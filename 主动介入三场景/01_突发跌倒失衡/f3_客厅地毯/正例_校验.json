@@ -1,0 +1,35 @@
+{
+  "clip_id": "fall_f3_p",
+  "status": "ok",
+  "category_id": "fall",
+  "pair_id": "f3",
+  "label": "positive",
+  "duration": 12,
+  "scene": "客厅地毯",
+  "model": "seedance_2.5_flash",
+  "seconds": 12.064,
+  "credits": 84,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.1867,
+    "segments": [],
+    "text": ""
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "画面呈现胸前向下视角，能看到自己手持遥控器、蓝色脚尖以及跌倒后贴近地面的手撑地画面。",
+    "label_match": "yes",
+    "target_seen": [
+      "手持遥控器及脚尖踏在地毯边缘",
+      "画面剧烈模糊下坠",
+      "跌倒后贴地视角",
+      "手掌撑在地毯上趴地"
+    ],
+    "issues": [
+      "出现的手部皮肤粗糙且布满浓密汗毛，不符合“老人”的外貌特征设定",
+      "图5至图8画面几乎完全静止，缺乏描述中“呼吸急促、身体微动”的动态感"
+    ],
+    "confidence": 4,
+    "summary": "视角和跌倒动作序列符合正例要求，但手部特征穿帮，且结尾趴地画面过于静态。"
+  }
+}

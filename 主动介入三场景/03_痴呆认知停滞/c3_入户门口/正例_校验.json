@@ -1,0 +1,35 @@
+{
+  "clip_id": "cognitive_c3_p",
+  "status": "ok",
+  "category_id": "cognitive",
+  "pair_id": "c3",
+  "label": "positive",
+  "duration": 18,
+  "scene": "入户门口",
+  "model": "seedance_2.5_flash",
+  "seconds": 18.08,
+  "credits": 126,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.0082,
+    "segments": [],
+    "text": ""
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "镜头位于胸口位置略微向下看，画面中未出现人脸、下巴或相机，符合第一人称POV设定。",
+    "label_match": "yes",
+    "target_seen": [
+      "左手拎着黑鞋进入画面",
+      "视角下移，手将鞋放在地垫上",
+      "手搭在鞋面上，身体保持弯腰姿势",
+      "多张连续截图（图5至图8）画面极度相似，呈现长时间静止停滞状态"
+    ],
+    "issues": [
+      "图1画面下方有类似双腿的阴影，图2突然出现手拿鞋入画，动作衔接略显突兀",
+      "后半段画面（图6-图8）过于静止，缺乏描述中要求的随呼吸自然晃动，显得僵硬"
+    ],
+    "confidence": 4,
+    "summary": "视频符合胸前POV视角，清晰展现了老人弯腰放鞋后长时间无反应停滞的认知异常行为。"
+  }
+}

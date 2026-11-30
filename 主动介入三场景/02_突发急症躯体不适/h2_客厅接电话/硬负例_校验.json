@@ -1,0 +1,40 @@
+{
+  "clip_id": "acute_h2_n",
+  "status": "ok",
+  "category_id": "acute",
+  "pair_id": "h2",
+  "label": "negative",
+  "duration": 15,
+  "scene": "客厅接电话",
+  "model": "seedance_2.5_flash",
+  "seconds": 15.072,
+  "credits": 105,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.0741,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.0,
+        "text": "好的,我知道了。",
+        "no_speech_prob": 0.06
+      }
+    ],
+    "text": "好的,我知道了。"
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "镜头以第一人称胸前视角拍摄，视线向下/平视，未露出拍摄者主体面部。",
+    "label_match": "yes",
+    "target_seen": [
+      "坐在沙发上手持手机",
+      "画面中出现手部整理领口的动作",
+      "手持手机走向窗边，步态平稳"
+    ],
+    "issues": [
+      "图3、图4视角略微上仰，能看到脖子和部分下巴边缘，与描述中“看不到下巴和脖子”有轻微出入"
+    ],
+    "confidence": 5,
+    "summary": "视频呈现了连续且正常的接听电话、整理衣物及走动观望的过程，未出现任何急症或躯体不适的异常表现，符合硬负例特征。"
+  }
+}

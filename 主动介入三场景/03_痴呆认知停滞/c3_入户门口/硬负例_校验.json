@@ -1,0 +1,38 @@
+{
+  "clip_id": "cognitive_c3_n",
+  "status": "ok",
+  "category_id": "cognitive",
+  "pair_id": "c3",
+  "label": "negative",
+  "duration": 18,
+  "scene": "入户门口",
+  "model": "seedance_2.5_flash",
+  "seconds": 18.08,
+  "credits": 126,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.0325,
+    "segments": [],
+    "text": ""
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "视角一直保持胸前向下俯视，符合第一人称自我视角（Ego-POV）。",
+    "label_match": "uncertain",
+    "target_seen": [
+      "第一人称看向防盗门",
+      "左手拿着一双黑鞋",
+      "双脚穿好黑鞋站立",
+      "手在鞋面处调整"
+    ],
+    "issues": [
+      "描述为“左手拎着一只黑布鞋”，画面中却是一双手/单手拿着两只黑鞋",
+      "图3下方出现难以解释的光脚趾，属画面穿帮",
+      "缺少明确的“坐在换鞋凳上”的动作视角体现",
+      "未见明显的“伸手开门”动作，图8仅停留在站立",
+      "鞋面细节模糊，未见清晰系鞋带动作"
+    ],
+    "confidence": 4,
+    "summary": "视频为正常出门前的穿鞋准备动作（无异常停滞），但存在穿帮和关键动作缺失，未完整满足要求。"
+  }
+}

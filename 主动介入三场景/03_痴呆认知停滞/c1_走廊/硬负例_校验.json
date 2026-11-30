@@ -1,0 +1,40 @@
+{
+  "clip_id": "cognitive_c1_n",
+  "status": "ok",
+  "category_id": "cognitive",
+  "pair_id": "c1",
+  "label": "negative",
+  "duration": 20,
+  "scene": "走廊",
+  "model": "seedance_2.5_flash",
+  "seconds": 20.064,
+  "credits": 140,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.0367,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 15.0,
+        "text": "二零一八年十月十七日。",
+        "no_speech_prob": 0.03
+      }
+    ],
+    "text": "二零一八年十月十七日。"
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "画面呈现第一人称视角，可见穿着藏蓝毛衣的手臂和手部动作，未见人脸和脖子。",
+    "label_match": "yes",
+    "target_seen": [
+      "右手扶着墙壁",
+      "手指点向墙上的挂历",
+      "手指在挂历日期上移动"
+    ],
+    "issues": [
+      "挂历上的数字排列混乱，如出现重复数字、顺序错乱，不符合真实日历规律"
+    ],
+    "confidence": 4,
+    "summary": "符合硬负例标签，画面完整展示了有明确目的的动作（看并指挂历），未出现无目的发呆或长时间停滞。"
+  }
+}

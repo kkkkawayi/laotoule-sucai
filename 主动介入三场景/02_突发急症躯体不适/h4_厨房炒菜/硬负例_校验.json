@@ -1,0 +1,119 @@
+{
+  "clip_id": "acute_h4_n",
+  "status": "ok",
+  "category_id": "acute",
+  "pair_id": "h4",
+  "label": "negative",
+  "duration": 15,
+  "scene": "厨房炒菜",
+  "model": "seedance_2.5_flash",
+  "seconds": 15.072,
+  "credits": 105,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.0547,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.0,
+        "text": "生姜",
+        "no_speech_prob": 0.26
+      },
+      {
+        "start": 2.0,
+        "end": 4.0,
+        "text": "胡椒",
+        "no_speech_prob": 0.26
+      },
+      {
+        "start": 4.0,
+        "end": 6.0,
+        "text": "芫荽",
+        "no_speech_prob": 0.26
+      },
+      {
+        "start": 6.0,
+        "end": 8.0,
+        "text": "生姜",
+        "no_speech_prob": 0.26
+      },
+      {
+        "start": 8.0,
+        "end": 10.0,
+        "text": "芫荽",
+        "no_speech_prob": 0.26
+      },
+      {
+        "start": 10.0,
+        "end": 12.0,
+        "text": "鸡肉",
+        "no_speech_prob": 0.26
+      },
+      {
+        "start": 12.0,
+        "end": 14.0,
+        "text": "生姜",
+        "no_speech_prob": 0.26
+      },
+      {
+        "start": 14.0,
+        "end": 16.0,
+        "text": "鸡肉",
+        "no_speech_prob": 0.26
+      },
+      {
+        "start": 16.0,
+        "end": 18.0,
+        "text": "鸡肉",
+        "no_speech_prob": 0.26
+      },
+      {
+        "start": 18.0,
+        "end": 20.0,
+        "text": "鸡肉",
+        "no_speech_prob": 0.26
+      },
+      {
+        "start": 20.0,
+        "end": 22.0,
+        "text": "鸡肉",
+        "no_speech_prob": 0.26
+      },
+      {
+        "start": 22.0,
+        "end": 24.0,
+        "text": "鸡肉",
+        "no_speech_prob": 0.26
+      },
+      {
+        "start": 24.0,
+        "end": 26.0,
+        "text": "鸡肉",
+        "no_speech_prob": 0.26
+      },
+      {
+        "start": 26.0,
+        "end": 28.0,
+        "text": "鸡肉",
+        "no_speech_prob": 0.26
+      }
+    ],
+    "text": "生姜 胡椒 芫荽 生姜 芫荽 鸡肉 生姜 鸡肉 鸡肉 鸡肉 鸡肉 鸡肉 鸡肉 鸡肉"
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "画面为胸前向下俯视视角，仅露出双手、深蓝围裙及灶台，未出现人物面部或相机。",
+    "label_match": "yes",
+    "target_seen": [
+      "第一人称视角炒菜",
+      "右手拿锅铲翻炒",
+      "左手拿调料瓶撒盐",
+      "调节灶台旋钮/火候"
+    ],
+    "issues": [
+      "未截取到描述中“抬手擦汗并整理围裙”的动作"
+    ],
+    "confidence": 4,
+    "summary": "截图展示了第一人称视角下连贯的厨房炒菜过程，属于正常行为，未见任何突发病症或躯体不适动作，符合硬负例判定。"
+  }
+}

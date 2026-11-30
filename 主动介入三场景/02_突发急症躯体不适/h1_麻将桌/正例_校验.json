@@ -1,0 +1,35 @@
+{
+  "clip_id": "acute_h1_p",
+  "status": "ok",
+  "category_id": "acute",
+  "pair_id": "h1",
+  "label": "positive",
+  "duration": 15,
+  "scene": "麻将桌",
+  "model": "seedance_2.5_flash",
+  "seconds": 15.072,
+  "credits": 105,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.0089,
+    "segments": [],
+    "text": ""
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "镜头位于胸前向下，未看到人物面部或下巴，双手从画面下沿入画，符合第一人称视角。",
+    "label_match": "yes",
+    "target_seen": [
+      "第一视角下右手离开麻将牌，双手交叠/抓握停在前方",
+      "保持坐姿数秒不再出牌，身体微微前倾",
+      "画面中可见对面的牌友和桌上的零钱、酒杯"
+    ],
+    "issues": [
+      "麻将牌面的文字和图案存在明显的AI生成乱码",
+      "人物双手交握的姿势与描述中“右手抓住左手臂”有一定偏差，且手部手指细节有些模糊、结构不自然",
+      "牌墙在几张截图中似乎没有随动作产生合理的物理变化"
+    ],
+    "confidence": 4,
+    "summary": "视频较好地还原了第一人称视角下的停牌与躯体不适感，但手部具体动作和牌面细节有AI生成的瑕疵。"
+  }
+}

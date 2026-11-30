@@ -1,0 +1,37 @@
+{
+  "clip_id": "acute_h7_p",
+  "status": "ok",
+  "category_id": "acute",
+  "pair_id": "h7",
+  "label": "positive",
+  "duration": 14,
+  "scene": "客厅看电视",
+  "model": "seedance_2.5_flash",
+  "seconds": 14.08,
+  "credits": 98,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.0408,
+    "segments": [],
+    "text": ""
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "整体视角位于胸前偏下，能看到双手和前方电视，符合第一人称视角。",
+    "label_match": "uncertain",
+    "target_seen": [
+      "双手拿着遥控器看着电视",
+      "双手交握/抓握前臂的突兀特写",
+      "双手放在沙发扶手上"
+    ],
+    "issues": [
+      "图3至图6手部位置紧贴镜头且姿态突兀，不符合坐姿胸前视角的正常景深",
+      "图2到图3之间未见遥控器被放下的过程",
+      "图7和图8中双手分开放在沙发上，左手并未按描述一直抓着右前臂",
+      "手部皮肤纹理和形态偏向年轻人，缺乏老人特征",
+      "手部动作和构图在连续截图中发生不自然跳动，疑似非单镜头连续拍摄"
+    ],
+    "confidence": 4,
+    "summary": "虽有索臂躯体不适的意图，但动作严重不连贯且姿态变形，画面逻辑与描述不符。"
+  }
+}

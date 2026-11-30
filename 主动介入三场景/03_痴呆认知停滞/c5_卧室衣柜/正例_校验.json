@@ -1,0 +1,31 @@
+{
+  "clip_id": "cognitive_c5_p",
+  "status": "ok",
+  "category_id": "cognitive",
+  "pair_id": "c5",
+  "label": "positive",
+  "duration": 20,
+  "scene": "卧室衣柜",
+  "model": "seedance_2.5_flash",
+  "seconds": 20.064,
+  "credits": 140,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.0024,
+    "segments": [],
+    "text": ""
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "画面呈现胸前略微向下的视角，看不到人物面部和脖子，手从画面下方伸出，符合第一人称视角特征。",
+    "label_match": "yes",
+    "target_seen": [
+      "左手从画面下方入画，拎着一件灰毛衣",
+      "将毛衣举到胸前位置",
+      "后续截图中姿势基本定格，保持举着毛衣站立不动的状态"
+    ],
+    "issues": [],
+    "confidence": 4,
+    "summary": "视频准确呈现了第一人称胸前视角下，人物举起毛衣后陷入长时间静止的认知停滞正例行为。"
+  }
+}

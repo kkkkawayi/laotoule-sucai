@@ -1,0 +1,35 @@
+{
+  "clip_id": "acute_h8_p",
+  "status": "ok",
+  "category_id": "acute",
+  "pair_id": "h8",
+  "label": "positive",
+  "duration": 15,
+  "scene": "楼梯间",
+  "model": "seedance_2.5_flash",
+  "seconds": 15.072,
+  "credits": 105,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.045,
+    "segments": [],
+    "text": ""
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "镜头在胸口位置向下俯视，能看到自己的双脚和双手，未露出脸部或脖子。",
+    "label_match": "yes",
+    "target_seen": [
+      "第一人称视角下的双腿和黑色运动鞋",
+      "左手握住右前臂、右手抓着栏杆的姿势",
+      "站在同一级台阶上保持静止不动"
+    ],
+    "issues": [
+      "描述要求‘往上走’，但画面视角明显是在向下俯视楼梯，看起来是在下楼",
+      "描述中提及的‘楼道的窗户’在画面里没有清晰呈现，只看到上方射入的光线",
+      "截图3至8之间画面几乎完全静止，没有明显的呼吸起伏或轻微晃动反馈"
+    ],
+    "confidence": 4,
+    "summary": "画面成功呈现了停下后抓手臂并停滞的不适状态，但出现了上楼/下楼的方向矛盾。"
+  }
+}

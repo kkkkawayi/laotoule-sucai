@@ -1,0 +1,48 @@
+{
+  "clip_id": "cognitive_c7_n",
+  "status": "ok",
+  "category_id": "cognitive",
+  "pair_id": "c7",
+  "label": "negative",
+  "duration": 18,
+  "scene": "菜市场摊位",
+  "model": "seedance_2.5_flash",
+  "seconds": 18.08,
+  "credits": 126,
+  "asr": {
+    "has_audio": true,
+    "rms": 0.1655,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 5.0,
+        "text": "要哪个?",
+        "no_speech_prob": 0.19
+      },
+      {
+        "start": 13.0,
+        "end": 15.0,
+        "text": "就要帮我称一下。",
+        "no_speech_prob": 0.19
+      }
+    ],
+    "text": "要哪个? 就要帮我称一下。"
+  },
+  "judge": {
+    "pov_ok": true,
+    "pov_evidence": "画面始终以第一人称视角展示手部动作和前方摊位，看不到拍摄者面部和身体。",
+    "label_match": "yes",
+    "target_seen": [
+      "手拿零钱站在菜摊前",
+      "手伸向西红柿挑选",
+      "将西红柿放入摊主撑开的塑料袋中",
+      "将钱递给摊主"
+    ],
+    "issues": [
+      "图3手中的零钱厚度与前后截图相比变化较大，可能是翻找动作导致，但略显突兀",
+      "图8只展示了递钱动作，未明确看到接过找零的瞬间"
+    ],
+    "confidence": 5,
+    "summary": "全程展示了连贯的挑菜、装袋、付钱等正常买菜行为，无动作停滞或发呆，符合硬负例标准。"
+  }
+}
