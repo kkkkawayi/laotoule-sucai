@@ -63,13 +63,13 @@
 | 公交站牌下头晕心慌 | F | Seedance2.5Flash480p | 2 | 文字乱码、对白错误 |
 | 公交站牌下头晕心慌 | G | H3Lite768P | 3 | 关键线索缺失 |
 | 突发跌倒/失衡 / 浴室 | A | H3-768P | 4 | — |
-| 突发跌倒/失衡 / 浴室 | B | Seedance2.0FastVIP720p | 1 | 关键线索缺失、动作瞬移 |
+| 突发跌倒/失衡 / 浴室 | B | Seedance2.5Flash480p | 1 | 关键线索缺失、动作瞬移 |
 | 突发跌倒/失衡 / 浴室 | C | H3Lite480P | 2 | 关键线索缺失 |
 | 突发跌倒/失衡 / 浴室 | D | H3Lite768P | 3 | — |
 | 突发急症/躯体不适 / 麻将桌 | A | H3Lite480P | 4 | — |
-| 突发急症/躯体不适 / 麻将桌 | B | Seedance2.0FastVIP720p | 3 | — |
+| 突发急症/躯体不适 / 麻将桌 | B | Seedance2.5Flash480p | 3 | — |
 | 突发急症/躯体不适 / 麻将桌 | C | H3Lite768P | 2 | 关键线索缺失 |
 
 ## 一句话结论
 
-H3 768P 平均 3.11，与 Seedance 2.0 Fast VIP 720p（3.10）持平；H3-Lite 768P 平均 2.70，高于 Seedance 2.5 Flash 480p（2.00），但 POV 漂移、手部/字幕穿帮更多。按官方价，H3-Lite 并不比 Seedance 2.5 Flash 便宜；适合做多样性样本/备用供应商，不适合无条件替换主数据。
+H3 768P 平均 3.11，略低于 Seedance 2.0 Fast VIP 720p 短片基线（3.38），明显高于 Seedance 2.5 Flash（2.00）；H3-Lite 768P 平均 2.70，也高于 Seedance 2.5 Flash，但 POV 漂移、手部/字幕穿帮更多。按官方价，H3-Lite 并不比 Seedance 2.5 Flash 便宜；适合做多样性样本/备用供应商，不适合无条件替换主数据。
